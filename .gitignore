@@ -31,3 +31,18 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Arquivos de build
+target/
+bin/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Banco de dados (não versionar)
+*.db
